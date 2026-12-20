@@ -1,0 +1,18 @@
+[
+  {
+    "name": "learn.microsoft.com/aspnet/core/blazor",
+    "url": "https://learn.microsoft.com/aspnet/core/blazor/"
+  },
+  {
+    "name": "dotnet.microsoft.com/apps/aspnet/web-apps/blazor",
+    "url": "https://dotnet.microsoft.com/apps/aspnet/web-apps/blazor"
+  },
+  {
+    "name": "bunit.dev",
+    "url": "https://bunit.dev/"
+  },
+  {
+    "name": "dotnet/aspnetcore",
+    "url": "https://github.com/dotnet/aspnetcore"
+  }
+]
